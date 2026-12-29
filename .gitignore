@@ -1,0 +1,29 @@
+.gradle/
+.idea/
+local.properties
+**/build/
+*.iml
+*.jks
+*.keystore
+
+# Shared Android APK release automation
+key.properties
+keystore.properties
+signing.properties
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+.codex-attachments/
+.codex-remote-attachments/
+*.apk
+*.aab
+
+work/
+
+__pycache__/
+
+# Pinned MIT-licensed launcher build input
+!app/src/main/assets/cleanyourtv-tivo.apk
